@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(#0b132b, #1c2541);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  overflow-x: hidden;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+/* Images */
+img {
+  max-width: 300px;
+  border-radius: 12px;
+  margin: 1.5rem 0;
+}
+
+/* Gift */
+#gift {
+  font-size: 5rem;
+  cursor: pointer;
+  animation: glow 2s infinite;
+  margin: 1rem 0;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 5px gold; }
+  50% { text-shadow: 0 0 25px gold; }
+  100% { text-shadow: 0 0 5px gold; }
+}
+
+/* Snow canvas */
+#snowCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+}
